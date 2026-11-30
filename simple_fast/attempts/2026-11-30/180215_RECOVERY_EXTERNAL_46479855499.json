@@ -1,0 +1,9 @@
+{
+  "schema_version": 2,
+  "boundary_utc": "2026-11-30T18:00:00+00:00",
+  "outcome": "SKIPPED_EXISTS",
+  "trigger_role": "RECOVERY_EXTERNAL",
+  "github_run_id": "46479855499",
+  "github_run_attempt": "1",
+  "script_started_at_utc": "2026-11-30T18:02:15.287584+00:00"
+}
