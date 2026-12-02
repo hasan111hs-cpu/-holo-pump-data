@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "record": "REPORT",
+  "report_date": "2026-12-02",
+  "boundary_utc": "2026-12-02T18:00:00+00:00",
+  "boundary_dubai": "2026-12-02T22:00:00+04:00",
+  "generated_at_utc": "2026-12-02T18:00:58.933742+00:00",
+  "stage": "FINAL",
+  "final": true,
+  "signal_valid": true,
+  "signal_generated_at_utc": "2026-12-02T18:00:38.626546+00:00",
+  "rules": {
+    "entry": "Binance Spot price at 22:05 Dubai (open of the 18:05 UTC 1m candle)",
+    "fee_per_side": 0.001,
+    "same_minute_tp_sl": "counts as SL",
+    "comparison_track": "instant = entry at the live ask when the decision is made (about 22:00:40 Dubai); same fees and exits",
+    "start_equity_each": 10000.0,
+    "paper_trading_only": true
+  },
+  "totals": {
+    "entry_2205": {
+      "cumulative_net_pnl": -7949.51,
+      "today_realized_net_pnl": -515.8,
+      "trades": 78
+    },
+    "entry_instant": {
+      "cumulative_net_pnl": -7355.4,
+      "today_realized_net_pnl": -750.77,
+      "trades": 78
+    }
+  },
+  "strategies": {
+    "SimpleP": {
+      "symbol": "PUMPUSDT",
+      "gate_pct": 6.5,
+      "tp_pct": 4.0,
+      "sl_pct": 2.5,
+      "decision": "NO TRADE",
+      "reason": "24h return -1.02% is below the +6.5% gate",
+      "return_pct": -1.0224948875255602,
+      "entry": null,
+      "price_marks": null,
+      "previous_trade": {
+        "status": "TIME_EXIT",
+        "ambiguous_same_minute": false,
+        "entry_price": 0.002934,
+        "exit_price": 0.002903,
+        "exit_time_dubai": "2026-12-02T22:00:00+04:00",
+        "gross_return_pct": -1.0566,
+        "net_return_pct": -1.2543
+      },
+      "today_realized_net_pnl": -124.49,
+      "cumulative_net_pnl": -199.33,
+      "equity": 9800.67,
+      "trades": 6,
+      "wins": 2,
+      "losses": 4,
+      "win_rate_pct": 33.33,
+      "open_position": null,
+      "instant": {
+        "entry": null,
+        "previous_trade": {
+          "status": "SL",
+          "ambiguous_same_minute": false,
+          "entry_price": 0.002939,
+          "exit_price": 0.0028655250000000003,
+          "net_return_pct": -2.6948
+        },
+        "today_realized_net_pnl": -285.29,
+        "cumulative_net_pnl": 301.54,
+        "equity": 10301.54,
+        "trades": 6,
+        "wins": 3,
+        "losses": 3,
+        "win_rate_pct": 50.0
+      }
+    },
+    "SimpleP2": {
+      "symbol": "PUMPUSDT",
+      "gate_pct": 6.5,
+      "tp_pct": 2.5,
+      "sl_pct": 5.5,
+      "decision": "NO TRADE",
+      "reason": "24h return -1.02% is below the +6.5% gate",
+      "return_pct": -1.0224948875255602,
+      "entry": null,
+      "price_marks": null,
+      "previous_trade": {
+        "status": "TIME_EXIT",
+        "ambiguous_same_minute": false,
+        "entry_price": 0.002934,
+        "exit_price": 0.002903,
+        "exit_time_dubai": "2026-12-02T22:00:00+04:00",
+        "gross_return_pct": -1.0566,
+        "net_return_pct": -1.2543
+      },
+      "today_realized_net_pnl": -119.42,
+      "cumulative_net_pnl": -598.21,
+      "equity": 9401.79,
+      "trades": 6,
+      "wins": 3,
+      "losses": 3,
+      "win_rate_pct": 50.0,
+      "open_position": null,
+      "instant": {
+        "entry": null,
+        "previous_trade": {
+          "status": "TIME_EXIT",
+          "ambiguous_same_minute": false,
+          "entry_price": 0.002939,
+          "exit_price": 0.002903,
+          "net_return_pct": -1.4223
+        },
+        "today_realized_net_pnl": -135.42,
+        "cumulative_net_pnl": -614.21,
+        "equity": 9385.79,
+        "trades": 6,
+        "wins": 3,
+        "losses": 3,
+        "win_rate_pct": 50.0
+      }
+    },
+    "SimpleE": {
+      "symbol": "ENAUSDT",
+      "gate_pct": 1.0,
+      "tp_pct": 4.0,
+      "sl_pct": 2.5,
+      "decision": "NO TRADE",
+      "reason": "24h return -1.39% is below the +1.0% gate",
+      "return_pct": -1.3876040703052706,
+      "entry": null,
+      "price_marks": null,
+      "previous_trade": {
+        "status": "SL",
+        "ambiguous_same_minute": false,
+        "entry_price": 0.1082,
+        "exit_price": 0.105495,
+        "exit_time_dubai": "2026-12-02T02:37:00+04:00",
+        "gross_return_pct": -2.5,
+        "net_return_pct": -2.6948
+      },
+      "today_realized_net_pnl": -204.02,
+      "cumulative_net_pnl": -2633.31,
+      "equity": 7366.69,
+      "trades": 23,
+      "wins": 5,
+      "losses": 18,
+      "win_rate_pct": 21.74,
+      "open_position": null,
+      "instant": {
+        "entry": null,
+        "previous_trade": {
+          "status": "SL",
+          "ambiguous_same_minute": false,
+          "entry_price": 0.1083,
+          "exit_price": 0.10559249999999999,
+          "net_return_pct": -2.6948
+        },
+        "today_realized_net_pnl": -204.02,
+        "cumulative_net_pnl": -2633.31,
+        "equity": 7366.69,
+        "trades": 23,
+        "wins": 5,
+        "losses": 18,
+        "win_rate_pct": 21.74
+      }
+    },
+    "SimpleE2": {
+      "symbol": "ENAUSDT",
+      "gate_pct": 1.0,
+      "tp_pct": 6.75,
+      "sl_pct": 6.75,
+      "decision": "NO TRADE",
+      "reason": "24h return -1.39% is below the +1.0% gate",
+      "return_pct": -1.3876040703052706,
+      "entry": null,
+      "price_marks": null,
+      "previous_trade": {
+        "status": "TIME_EXIT",
+        "ambiguous_same_minute": false,
+        "entry_price": 0.1082,
+        "exit_price": 0.1065,
+        "exit_time_dubai": "2026-12-02T22:00:00+04:00",
+        "gross_return_pct": -1.5712,
+        "net_return_pct": -1.7678
+      },
+      "today_realized_net_pnl": -121.47,
+      "cumulative_net_pnl": -3250.41,
+      "equity": 6749.59,
+      "trades": 23,
+      "wins": 8,
+      "losses": 15,
+      "win_rate_pct": 34.78,
+      "open_position": null,
+      "instant": {
+        "entry": null,
+        "previous_trade": {
+          "status": "TIME_EXIT",
+          "ambiguous_same_minute": false,
+          "entry_price": 0.1083,
+          "exit_price": 0.1065,
+          "net_return_pct": -1.8585
+        },
+        "today_realized_net_pnl": -134.0,
+        "cumulative_net_pnl": -2924.07,
+        "equity": 7075.93,
+        "trades": 23,
+        "wins": 8,
+        "losses": 15,
+        "win_rate_pct": 34.78
+      }
+    },
+    "SimpleH": {
+      "symbol": "HOLOUSDT",
+      "gate_pct": 2.0,
+      "tp_pct": 4.0,
+      "sl_pct": 2.5,
+      "decision": "NO TRADE",
+      "reason": "24h return +0.24% is below the +2.0% gate",
+      "return_pct": 0.24330900243310083,
+      "entry": null,
+      "price_marks": null,
+      "previous_trade": {
+        "status": "TIME_EXIT",
+        "ambiguous_same_minute": false,
+        "entry_price": 0.041,
+        "exit_price": 0.0412,
+        "exit_time_dubai": "2026-12-02T22:00:00+04:00",
+        "gross_return_pct": 0.4878,
+        "net_return_pct": 0.287
+      },
+      "today_realized_net_pnl": 25.96,
+      "cumulative_net_pnl": -927.88,
+      "equity": 9072.12,
+      "trades": 10,
+      "wins": 4,
+      "losses": 6,
+      "win_rate_pct": 40.0,
+      "open_position": null,
+      "instant": {
+        "entry": null,
+        "previous_trade": {
+          "status": "TIME_EXIT",
+          "ambiguous_same_minute": false,
+          "entry_price": 0.0411,
+          "exit_price": 0.0412,
+          "net_return_pct": 0.043
+        },
+        "today_realized_net_pnl": 3.86,
+        "cumulative_net_pnl": -1025.5,
+        "equity": 8974.5,
+        "trades": 10,
+        "wins": 4,
+        "losses": 6,
+        "win_rate_pct": 40.0
+      }
+    },
+    "SimpleH2": {
+      "symbol": "HOLOUSDT",
+      "gate_pct": 2.0,
+      "tp_pct": 6.0,
+      "sl_pct": 5.0,
+      "decision": "NO TRADE",
+      "reason": "24h return +0.24% is below the +2.0% gate",
+      "return_pct": 0.24330900243310083,
+      "entry": null,
+      "price_marks": null,
+      "previous_trade": {
+        "status": "TIME_EXIT",
+        "ambiguous_same_minute": false,
+        "entry_price": 0.041,
+        "exit_price": 0.0412,
+        "exit_time_dubai": "2026-12-02T22:00:00+04:00",
+        "gross_return_pct": 0.4878,
+        "net_return_pct": 0.287
+      },
+      "today_realized_net_pnl": 27.64,
+      "cumulative_net_pnl": -340.37,
+      "equity": 9659.63,
+      "trades": 10,
+      "wins": 5,
+      "losses": 5,
+      "win_rate_pct": 50.0,
+      "open_position": null,
+      "instant": {
+        "entry": null,
+        "previous_trade": {
+          "status": "TIME_EXIT",
+          "ambiguous_same_minute": false,
+          "entry_price": 0.0411,
+          "exit_price": 0.0412,
+          "net_return_pct": 0.043
+        },
+        "today_realized_net_pnl": 4.1,
+        "cumulative_net_pnl": -459.85,
+        "equity": 9540.15,
+        "trades": 10,
+        "wins": 5,
+        "losses": 5,
+        "win_rate_pct": 50.0
+      }
+    }
+  }
+}
