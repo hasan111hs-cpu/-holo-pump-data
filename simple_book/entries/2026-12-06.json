@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "record": "ENTRY",
+  "immutable": true,
+  "boundary_utc": "2026-12-06T18:00:00+00:00",
+  "entry_rule": "OPEN of the Binance Spot 1m candle at 18:05 UTC (22:05 Dubai)",
+  "fee_per_side": 0.001,
+  "captured_at_utc": "2026-12-06T18:05:03.931754+00:00",
+  "captured_late": false,
+  "strategies": {
+    "SimpleP": {
+      "symbol": "PUMPUSDT",
+      "decision": "NO TRADE",
+      "status": "NO_POSITION"
+    },
+    "SimpleP2": {
+      "symbol": "PUMPUSDT",
+      "decision": "NO TRADE",
+      "status": "NO_POSITION"
+    },
+    "SimpleE": {
+      "symbol": "ENAUSDT",
+      "decision": "BUY",
+      "status": "ENTERED",
+      "entry_price": 0.0928,
+      "entry_time_utc": "2026-12-06T18:05:00+00:00",
+      "entry_time_dubai": "2026-12-06T22:05:00+04:00",
+      "tp_price": 0.096512,
+      "sl_price": 0.09047999999999999,
+      "expiry_utc": "2026-12-07T18:00:00+00:00"
+    },
+    "SimpleE2": {
+      "symbol": "ENAUSDT",
+      "decision": "BUY",
+      "status": "ENTERED",
+      "entry_price": 0.0928,
+      "entry_time_utc": "2026-12-06T18:05:00+00:00",
+      "entry_time_dubai": "2026-12-06T22:05:00+04:00",
+      "tp_price": 0.09906399999999999,
+      "sl_price": 0.08653599999999999,
+      "expiry_utc": "2026-12-07T18:00:00+00:00"
+    },
+    "SimpleH": {
+      "symbol": "HOLOUSDT",
+      "decision": "BUY",
+      "status": "ENTERED",
+      "entry_price": 0.0308,
+      "entry_time_utc": "2026-12-06T18:05:00+00:00",
+      "entry_time_dubai": "2026-12-06T22:05:00+04:00",
+      "tp_price": 0.032032000000000005,
+      "sl_price": 0.03003,
+      "expiry_utc": "2026-12-07T18:00:00+00:00"
+    },
+    "SimpleH2": {
+      "symbol": "HOLOUSDT",
+      "decision": "BUY",
+      "status": "ENTERED",
+      "entry_price": 0.0308,
+      "entry_time_utc": "2026-12-06T18:05:00+00:00",
+      "entry_time_dubai": "2026-12-06T22:05:00+04:00",
+      "tp_price": 0.032648,
+      "sl_price": 0.02926,
+      "expiry_utc": "2026-12-07T18:00:00+00:00"
+    }
+  }
+}
