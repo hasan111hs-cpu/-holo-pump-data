@@ -18,6 +18,14 @@
       "expected_at_utc": "2026-12-06T16:47:00+00:00"
     },
     {
+      "stage": "SIGNAL_JOB_EXPECTED",
+      "status": "ok",
+      "detail": "16:47 UTC cutoff",
+      "recorded_at_utc": "2026-12-07T03:52:55.991537+00:00",
+      "trigger_role": "POST_DEADLINE_AUDIT",
+      "expected_at_utc": "2026-12-06T16:47:00+00:00"
+    },
+    {
       "stage": "SIGNAL_JOB_STARTED",
       "status": "ok",
       "detail": "run 294 schedule role=POST_DEADLINE_AUDIT",
@@ -32,6 +40,13 @@
       "trigger_role": "POST_DEADLINE_AUDIT"
     },
     {
+      "stage": "SIGNAL_JOB_STARTED",
+      "status": "ok",
+      "detail": "run 296 schedule role=POST_DEADLINE_AUDIT",
+      "recorded_at_utc": "2026-12-07T03:52:56.058474+00:00",
+      "trigger_role": "POST_DEADLINE_AUDIT"
+    },
+    {
       "stage": "COLLECTOR_HEALTH_CHECK",
       "status": "ok",
       "detail": "collector + btc_d completed",
@@ -43,6 +58,13 @@
       "status": "ok",
       "detail": "collector + btc_d completed",
       "recorded_at_utc": "2026-12-07T02:20:36.699176+00:00",
+      "trigger_role": "POST_DEADLINE_AUDIT"
+    },
+    {
+      "stage": "COLLECTOR_HEALTH_CHECK",
+      "status": "ok",
+      "detail": "collector + btc_d completed",
+      "recorded_at_utc": "2026-12-07T03:55:28.964082+00:00",
       "trigger_role": "POST_DEADLINE_AUDIT"
     },
     {
@@ -62,6 +84,14 @@
       "expected_at_utc": "2026-12-06T18:05:00+00:00"
     },
     {
+      "stage": "EXECUTION_JOB_EXPECTED",
+      "status": "ok",
+      "detail": "18:05 UTC activation",
+      "recorded_at_utc": "2026-12-07T03:55:29.197466+00:00",
+      "trigger_role": "POST_DEADLINE_AUDIT",
+      "expected_at_utc": "2026-12-06T18:05:00+00:00"
+    },
+    {
       "stage": "EXECUTION_JOB_STARTED",
       "status": "ok",
       "detail": "",
@@ -73,6 +103,13 @@
       "status": "ok",
       "detail": "",
       "recorded_at_utc": "2026-12-07T02:20:36.909596+00:00",
+      "trigger_role": "POST_DEADLINE_AUDIT"
+    },
+    {
+      "stage": "EXECUTION_JOB_STARTED",
+      "status": "ok",
+      "detail": "",
+      "recorded_at_utc": "2026-12-07T03:55:29.260561+00:00",
       "trigger_role": "POST_DEADLINE_AUDIT"
     },
     {
@@ -90,6 +127,13 @@
       "trigger_role": "POST_DEADLINE_AUDIT"
     },
     {
+      "stage": "REPORT_GENERATED",
+      "status": "ok",
+      "detail": "",
+      "recorded_at_utc": "2026-12-07T03:55:29.395787+00:00",
+      "trigger_role": "POST_DEADLINE_AUDIT"
+    },
+    {
       "stage": "T1_BINANCE_RECONCILIATION_COMPLETE",
       "status": "ok",
       "detail": "exact match both symbols",
@@ -100,6 +144,12 @@
       "status": "ok",
       "detail": "exact match both symbols",
       "recorded_at_utc": "2026-12-07T02:20:40.216562+00:00"
+    },
+    {
+      "stage": "T1_BINANCE_RECONCILIATION_COMPLETE",
+      "status": "ok",
+      "detail": "exact match both symbols",
+      "recorded_at_utc": "2026-12-07T03:55:32.748414+00:00"
     }
   ],
   "final_status": "OPERATIONAL FAILURE",
@@ -109,7 +159,7 @@
     {
       "stage": "SIGNAL_LOCKED",
       "reason": "no signal record; prospective lock never occurred",
-      "detected_at_utc": "2026-12-07T02:20:40.283403+00:00"
+      "detected_at_utc": "2026-12-07T03:55:32.849369+00:00"
     }
   ],
   "note": "NOT reconstructed. A missed causal lock is excluded from the prospective sample and is never labelled canonical.",
@@ -134,9 +184,9 @@
     }
   },
   "delays": {
-    "signal_start_delay_seconds": 34266.1,
+    "signal_start_delay_seconds": 39956.1,
     "signal_lock_delay_seconds": null,
-    "execution_start_delay_seconds": 29736.9
+    "execution_start_delay_seconds": 35429.3
   },
   "signal_locked_before_execution_activation": false,
   "hard_deadline_utc": "2026-12-06T18:05:00+00:00",
@@ -144,10 +194,10 @@
   "declared_purpose": "scheduled",
   "primary_external_failure": false,
   "recovery_external_success": false,
-  "actual_started_at_utc": "2026-12-07T02:20:40.216640+00:00",
+  "actual_started_at_utc": "2026-12-07T03:55:32.748496+00:00",
   "actual_run_date": "2026-12-07",
   "target_execution_date": "2026-12-06",
-  "scheduled_slot": "0 21 * * *",
+  "scheduled_slot": "0 23 * * *",
   "trigger_role": "POST_DEADLINE_AUDIT",
   "role_has_signal_authority": false,
   "trigger": "schedule",
@@ -156,18 +206,18 @@
   "timing": {
     "SIGNAL_JOB_STARTED": {
       "due_utc": "2026-12-06T16:47:00+00:00",
-      "started_utc": "2026-12-07T02:18:06.074424+00:00",
-      "lateness_minutes": 571.1,
+      "started_utc": "2026-12-07T03:52:56.058474+00:00",
+      "lateness_minutes": 665.9,
       "grace_minutes": 78,
       "within_grace": false
     },
     "EXECUTION_JOB_STARTED": {
       "due_utc": "2026-12-06T18:05:00+00:00",
-      "started_utc": "2026-12-07T02:20:36.909596+00:00",
-      "lateness_minutes": 495.6,
+      "started_utc": "2026-12-07T03:55:29.260561+00:00",
+      "lateness_minutes": 590.5,
       "grace_minutes": 78,
       "within_grace": false
     }
   },
-  "audited_at_utc": "2026-12-07T02:20:40.216651+00:00"
+  "audited_at_utc": "2026-12-07T03:55:32.748512+00:00"
 }
