@@ -4,9 +4,9 @@
   "report_date": "2026-12-08",
   "boundary_utc": "2026-12-08T18:00:00+00:00",
   "boundary_dubai": "2026-12-08T22:00:00+04:00",
-  "generated_at_utc": "2026-12-08T18:00:43.624516+00:00",
-  "stage": "DECISIONS_MADE_ENTRY_PENDING",
-  "final": false,
+  "generated_at_utc": "2026-12-08T18:05:05.139692+00:00",
+  "stage": "FINAL",
+  "final": true,
   "signal_valid": true,
   "signal_generated_at_utc": "2026-12-08T18:00:40.162890+00:00",
   "rules": {
@@ -101,8 +101,13 @@
       "reason": "24h return +10.21% is at or above the +1.0% gate",
       "return_pct": 10.213243546576866,
       "entry": {
-        "status": "PENDING",
-        "note": "Entry price is recorded at 22:05 Dubai"
+        "status": "ENTERED",
+        "entry_price": 0.0997,
+        "entry_time_utc": "2026-12-08T18:05:00+00:00",
+        "entry_time_dubai": "2026-12-08T22:05:00+04:00",
+        "tp_price": 0.103688,
+        "sl_price": 0.09720749999999999,
+        "expiry_utc": "2026-12-09T18:00:00+00:00"
       },
       "price_marks": {
         "at_decision": {
@@ -110,6 +115,12 @@
           "ask": 0.0992,
           "last": 0.0991,
           "seconds_after_boundary": 42.514
+        },
+        "open_dubai": {
+          "22:00": 0.0982,
+          "22:01": 0.099,
+          "22:02": 0.099,
+          "22:05": 0.0997
         }
       },
       "previous_trade": null,
@@ -120,9 +131,23 @@
       "wins": 5,
       "losses": 19,
       "win_rate_pct": 20.83,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-08",
+        "entry_price": 0.0997,
+        "entry_time_utc": "2026-12-08T18:05:00+00:00",
+        "tp_price": 0.103688,
+        "sl_price": 0.09720749999999999,
+        "expiry_utc": "2026-12-09T18:00:00+00:00"
+      },
       "instant": {
-        "entry": null,
+        "entry": {
+          "status": "ENTERED",
+          "entry_price": 0.0992,
+          "entry_time_utc": "2026-12-08T18:00:42.514337+00:00",
+          "entry_source": "live_ask_at_decision",
+          "tp_price": 0.103168,
+          "sl_price": 0.09672
+        },
         "previous_trade": null,
         "today_realized_net_pnl": 0.0,
         "cumulative_net_pnl": -2831.83,
@@ -142,8 +167,13 @@
       "reason": "24h return +10.21% is at or above the +1.0% gate",
       "return_pct": 10.213243546576866,
       "entry": {
-        "status": "PENDING",
-        "note": "Entry price is recorded at 22:05 Dubai"
+        "status": "ENTERED",
+        "entry_price": 0.0997,
+        "entry_time_utc": "2026-12-08T18:05:00+00:00",
+        "entry_time_dubai": "2026-12-08T22:05:00+04:00",
+        "tp_price": 0.10642974999999999,
+        "sl_price": 0.09297024999999999,
+        "expiry_utc": "2026-12-09T18:00:00+00:00"
       },
       "price_marks": {
         "at_decision": {
@@ -151,6 +181,12 @@
           "ask": 0.0992,
           "last": 0.0991,
           "seconds_after_boundary": 42.514
+        },
+        "open_dubai": {
+          "22:00": 0.0982,
+          "22:01": 0.099,
+          "22:02": 0.099,
+          "22:05": 0.0997
         }
       },
       "previous_trade": null,
@@ -161,9 +197,23 @@
       "wins": 8,
       "losses": 16,
       "win_rate_pct": 33.33,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-08",
+        "entry_price": 0.0997,
+        "entry_time_utc": "2026-12-08T18:05:00+00:00",
+        "tp_price": 0.10642974999999999,
+        "sl_price": 0.09297024999999999,
+        "expiry_utc": "2026-12-09T18:00:00+00:00"
+      },
       "instant": {
-        "entry": null,
+        "entry": {
+          "status": "ENTERED",
+          "entry_price": 0.0992,
+          "entry_time_utc": "2026-12-08T18:00:42.514337+00:00",
+          "entry_source": "live_ask_at_decision",
+          "tp_price": 0.10589599999999999,
+          "sl_price": 0.092504
+        },
         "previous_trade": null,
         "today_realized_net_pnl": 0.0,
         "cumulative_net_pnl": -3212.45,
@@ -183,8 +233,13 @@
       "reason": "24h return +10.13% is at or above the +2.0% gate",
       "return_pct": 10.130718954248374,
       "entry": {
-        "status": "PENDING",
-        "note": "Entry price is recorded at 22:05 Dubai"
+        "status": "ENTERED",
+        "entry_price": 0.0339,
+        "entry_time_utc": "2026-12-08T18:05:00+00:00",
+        "entry_time_dubai": "2026-12-08T22:05:00+04:00",
+        "tp_price": 0.035256,
+        "sl_price": 0.0330525,
+        "expiry_utc": "2026-12-09T18:00:00+00:00"
       },
       "price_marks": {
         "at_decision": {
@@ -192,6 +247,12 @@
           "ask": 0.0339,
           "last": 0.0339,
           "seconds_after_boundary": 43.614
+        },
+        "open_dubai": {
+          "22:00": 0.0339,
+          "22:01": 0.0336,
+          "22:02": 0.0337,
+          "22:05": 0.0339
         }
       },
       "previous_trade": null,
@@ -202,9 +263,23 @@
       "wins": 4,
       "losses": 7,
       "win_rate_pct": 36.36,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-08",
+        "entry_price": 0.0339,
+        "entry_time_utc": "2026-12-08T18:05:00+00:00",
+        "tp_price": 0.035256,
+        "sl_price": 0.0330525,
+        "expiry_utc": "2026-12-09T18:00:00+00:00"
+      },
       "instant": {
-        "entry": null,
+        "entry": {
+          "status": "ENTERED",
+          "entry_price": 0.0339,
+          "entry_time_utc": "2026-12-08T18:00:43.614325+00:00",
+          "entry_source": "live_ask_at_decision",
+          "tp_price": 0.035256,
+          "sl_price": 0.0330525
+        },
         "previous_trade": null,
         "today_realized_net_pnl": 0.0,
         "cumulative_net_pnl": -1267.35,
@@ -224,8 +299,13 @@
       "reason": "24h return +10.13% is at or above the +2.0% gate",
       "return_pct": 10.130718954248374,
       "entry": {
-        "status": "PENDING",
-        "note": "Entry price is recorded at 22:05 Dubai"
+        "status": "ENTERED",
+        "entry_price": 0.0339,
+        "entry_time_utc": "2026-12-08T18:05:00+00:00",
+        "entry_time_dubai": "2026-12-08T22:05:00+04:00",
+        "tp_price": 0.035934,
+        "sl_price": 0.032205,
+        "expiry_utc": "2026-12-09T18:00:00+00:00"
       },
       "price_marks": {
         "at_decision": {
@@ -233,6 +313,12 @@
           "ask": 0.0339,
           "last": 0.0339,
           "seconds_after_boundary": 43.614
+        },
+        "open_dubai": {
+          "22:00": 0.0339,
+          "22:01": 0.0336,
+          "22:02": 0.0337,
+          "22:05": 0.0339
         }
       },
       "previous_trade": null,
@@ -243,9 +329,23 @@
       "wins": 5,
       "losses": 6,
       "win_rate_pct": 45.45,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-08",
+        "entry_price": 0.0339,
+        "entry_time_utc": "2026-12-08T18:05:00+00:00",
+        "tp_price": 0.035934,
+        "sl_price": 0.032205,
+        "expiry_utc": "2026-12-09T18:00:00+00:00"
+      },
       "instant": {
-        "entry": null,
+        "entry": {
+          "status": "ENTERED",
+          "entry_price": 0.0339,
+          "entry_time_utc": "2026-12-08T18:00:43.614325+00:00",
+          "entry_source": "live_ask_at_decision",
+          "tp_price": 0.035934,
+          "sl_price": 0.032205
+        },
         "previous_trade": null,
         "today_realized_net_pnl": 0.0,
         "cumulative_net_pnl": -571.34,
