@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "record": "LEDGER",
-  "generated_at_utc": "2026-12-09T18:01:00.775744+00:00",
+  "generated_at_utc": "2026-12-09T18:05:04.611681+00:00",
   "start_equity": 10000.0,
   "fee_per_side": 0.001,
   "strategies": {
@@ -145,7 +145,14 @@
       "trades": 25,
       "wins": 6,
       "losses": 19,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-09",
+        "entry_price": 0.1011,
+        "entry_time_utc": "2026-12-09T18:05:00+00:00",
+        "tp_price": 0.105144,
+        "sl_price": 0.0985725,
+        "expiry_utc": "2026-12-10T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-04",
@@ -383,7 +390,14 @@
       "trades": 25,
       "wins": 9,
       "losses": 16,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-09",
+        "entry_price": 0.1011,
+        "entry_time_utc": "2026-12-09T18:05:00+00:00",
+        "tp_price": 0.10792424999999999,
+        "sl_price": 0.09427574999999999,
+        "expiry_utc": "2026-12-10T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-04",
@@ -999,7 +1013,14 @@
       "trades": 25,
       "wins": 6,
       "losses": 19,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-09",
+        "entry_price": 0.1007,
+        "entry_time_utc": "2026-12-09T18:00:49.338524+00:00",
+        "tp_price": 0.104728,
+        "sl_price": 0.09818249999999999,
+        "expiry_utc": "2026-12-10T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-04",
@@ -1237,7 +1258,14 @@
       "trades": 25,
       "wins": 9,
       "losses": 16,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-09",
+        "entry_price": 0.1007,
+        "entry_time_utc": "2026-12-09T18:00:49.338524+00:00",
+        "tp_price": 0.10749724999999999,
+        "sl_price": 0.09390275,
+        "expiry_utc": "2026-12-10T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-04",
