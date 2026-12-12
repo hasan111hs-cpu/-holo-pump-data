@@ -315,7 +315,7 @@
     {
       "stage": "SIGNAL_LOCKED",
       "reason": "no signal record; prospective lock never occurred",
-      "detected_at_utc": "2026-12-12T10:56:15.926559+00:00"
+      "detected_at_utc": "2026-12-12T12:04:32.058426+00:00"
     }
   ],
   "audited_at_utc": "2026-12-04T11:24:39.109674+00:00",
