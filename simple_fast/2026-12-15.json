@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "generated_at_utc": "2026-12-15T18:00:42.448258+00:00",
+  "boundary_utc": "2026-12-15T18:00:00+00:00",
+  "boundary_dubai": "2026-12-15T22:00:00+04:00",
+  "signal_window_start_utc": "2026-12-14T18:00:00+00:00",
+  "signal_window_end_utc": "2026-12-15T18:00:00+00:00",
+  "latency_seconds_after_boundary": 42.448,
+  "live_deadline_utc": "2026-12-15T18:05:00+00:00",
+  "live_eligible": true,
+  "immutable": true,
+  "status": "OK",
+  "trigger_role": "PRIMARY_EXTERNAL",
+  "github_run_id": "49609495678",
+  "github_run_attempt": "1",
+  "script_started_at_utc": "2026-12-15T18:00:38.683069+00:00",
+  "symbols": {
+    "PUMPUSDT": {
+      "status": "OK",
+      "open": 0.002432,
+      "close": 0.002284,
+      "return_pct": -6.08552631578948,
+      "threshold_pct": 6.5,
+      "qualified": false,
+      "decision": "NO TRADE",
+      "open_minute_utc": "2026-12-14T18:00:00+00:00",
+      "close_minute_utc": "2026-12-15T17:59:00+00:00",
+      "final_minute_close_time_ms": 1797357599999
+    },
+    "ENAUSDT": {
+      "status": "OK",
+      "open": 0.1013,
+      "close": 0.0989,
+      "return_pct": -2.369200394866733,
+      "threshold_pct": 1.0,
+      "qualified": false,
+      "decision": "NO TRADE",
+      "open_minute_utc": "2026-12-14T18:00:00+00:00",
+      "close_minute_utc": "2026-12-15T17:59:00+00:00",
+      "final_minute_close_time_ms": 1797357599999
+    },
+    "HOLOUSDT": {
+      "status": "OK",
+      "open": 0.033,
+      "close": 0.0316,
+      "return_pct": -4.242424242424237,
+      "threshold_pct": 2.0,
+      "qualified": false,
+      "decision": "NO TRADE",
+      "open_minute_utc": "2026-12-14T18:00:00+00:00",
+      "close_minute_utc": "2026-12-15T17:59:00+00:00",
+      "final_minute_close_time_ms": 1797357599999
+    }
+  }
+}
