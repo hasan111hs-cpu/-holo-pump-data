@@ -1,0 +1,9 @@
+{
+  "schema_version": 2,
+  "boundary_utc": "2026-12-17T18:00:00+00:00",
+  "outcome": "SKIPPED_EXISTS",
+  "trigger_role": "SCHEDULE_BACKUP",
+  "github_run_id": "50167319577",
+  "github_run_attempt": "1",
+  "script_started_at_utc": "2026-12-17T21:57:40.018368+00:00"
+}
