@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "record": "REPORT",
-  "report_date": "2026-12-16",
-  "boundary_utc": "2026-12-16T18:00:00+00:00",
-  "boundary_dubai": "2026-12-16T22:00:00+04:00",
-  "generated_at_utc": "2026-12-16T18:00:42.663396+00:00",
-  "stage": "FINAL",
-  "final": true,
+  "report_date": "2026-12-17",
+  "boundary_utc": "2026-12-17T18:00:00+00:00",
+  "boundary_dubai": "2026-12-17T22:00:00+04:00",
+  "generated_at_utc": "2026-12-17T18:01:03.362531+00:00",
+  "stage": "DECISIONS_MADE_ENTRY_PENDING",
+  "final": false,
   "signal_valid": true,
-  "signal_generated_at_utc": "2026-12-16T18:00:39.720274+00:00",
+  "signal_generated_at_utc": "2026-12-17T18:01:00.887724+00:00",
   "rules": {
     "entry": "Binance Spot price at 22:05 Dubai (open of the 18:05 UTC 1m candle)",
     "fee_per_side": 0.001,
@@ -35,11 +35,21 @@
       "gate_pct": 6.5,
       "tp_pct": 4.0,
       "sl_pct": 2.5,
-      "decision": "NO TRADE",
-      "reason": "24h return -0.31% is below the +6.5% gate",
-      "return_pct": -0.30634573304157975,
-      "entry": null,
-      "price_marks": null,
+      "decision": "BUY",
+      "reason": "24h return +14.45% is at or above the +6.5% gate",
+      "return_pct": 14.448836187966618,
+      "entry": {
+        "status": "PENDING",
+        "note": "Entry price is recorded at 22:05 Dubai"
+      },
+      "price_marks": {
+        "at_decision": {
+          "bid": 0.002609,
+          "ask": 0.00261,
+          "last": 0.00261,
+          "seconds_after_boundary": 61.75
+        }
+      },
       "previous_trade": null,
       "today_realized_net_pnl": 0.0,
       "cumulative_net_pnl": -199.33,
@@ -66,11 +76,21 @@
       "gate_pct": 6.5,
       "tp_pct": 2.5,
       "sl_pct": 5.5,
-      "decision": "NO TRADE",
-      "reason": "24h return -0.31% is below the +6.5% gate",
-      "return_pct": -0.30634573304157975,
-      "entry": null,
-      "price_marks": null,
+      "decision": "BUY",
+      "reason": "24h return +14.45% is at or above the +6.5% gate",
+      "return_pct": 14.448836187966618,
+      "entry": {
+        "status": "PENDING",
+        "note": "Entry price is recorded at 22:05 Dubai"
+      },
+      "price_marks": {
+        "at_decision": {
+          "bid": 0.002609,
+          "ask": 0.00261,
+          "last": 0.00261,
+          "seconds_after_boundary": 61.75
+        }
+      },
       "previous_trade": null,
       "today_realized_net_pnl": 0.0,
       "cumulative_net_pnl": -598.21,
@@ -97,11 +117,21 @@
       "gate_pct": 1.0,
       "tp_pct": 4.0,
       "sl_pct": 2.5,
-      "decision": "NO TRADE",
-      "reason": "24h return -2.53% is below the +1.0% gate",
-      "return_pct": -2.5252525252525304,
-      "entry": null,
-      "price_marks": null,
+      "decision": "BUY",
+      "reason": "24h return +22.61% is at or above the +1.0% gate",
+      "return_pct": 22.614107883817436,
+      "entry": {
+        "status": "PENDING",
+        "note": "Entry price is recorded at 22:05 Dubai"
+      },
+      "price_marks": {
+        "at_decision": {
+          "bid": 0.1182,
+          "ask": 0.1183,
+          "last": 0.1183,
+          "seconds_after_boundary": 62.547
+        }
+      },
       "previous_trade": null,
       "today_realized_net_pnl": 0.0,
       "cumulative_net_pnl": -3145.41,
@@ -128,11 +158,21 @@
       "gate_pct": 1.0,
       "tp_pct": 6.75,
       "sl_pct": 6.75,
-      "decision": "NO TRADE",
-      "reason": "24h return -2.53% is below the +1.0% gate",
-      "return_pct": -2.5252525252525304,
-      "entry": null,
-      "price_marks": null,
+      "decision": "BUY",
+      "reason": "24h return +22.61% is at or above the +1.0% gate",
+      "return_pct": 22.614107883817436,
+      "entry": {
+        "status": "PENDING",
+        "note": "Entry price is recorded at 22:05 Dubai"
+      },
+      "price_marks": {
+        "at_decision": {
+          "bid": 0.1182,
+          "ask": 0.1183,
+          "last": 0.1183,
+          "seconds_after_boundary": 62.547
+        }
+      },
       "previous_trade": null,
       "today_realized_net_pnl": 0.0,
       "cumulative_net_pnl": -3484.9,
@@ -159,11 +199,21 @@
       "gate_pct": 2.0,
       "tp_pct": 4.0,
       "sl_pct": 2.5,
-      "decision": "NO TRADE",
-      "reason": "24h return -0.95% is below the +2.0% gate",
-      "return_pct": -0.9493670886076,
-      "entry": null,
-      "price_marks": null,
+      "decision": "BUY",
+      "reason": "24h return +6.39% is at or above the +2.0% gate",
+      "return_pct": 6.389776357827492,
+      "entry": {
+        "status": "PENDING",
+        "note": "Entry price is recorded at 22:05 Dubai"
+      },
+      "price_marks": {
+        "at_decision": {
+          "bid": 0.0333,
+          "ask": 0.0335,
+          "last": 0.0333,
+          "seconds_after_boundary": 63.351
+        }
+      },
       "previous_trade": null,
       "today_realized_net_pnl": 0.0,
       "cumulative_net_pnl": -1641.72,
@@ -190,11 +240,21 @@
       "gate_pct": 2.0,
       "tp_pct": 6.0,
       "sl_pct": 5.0,
-      "decision": "NO TRADE",
-      "reason": "24h return -0.95% is below the +2.0% gate",
-      "return_pct": -0.9493670886076,
-      "entry": null,
-      "price_marks": null,
+      "decision": "BUY",
+      "reason": "24h return +6.39% is at or above the +2.0% gate",
+      "return_pct": 6.389776357827492,
+      "entry": {
+        "status": "PENDING",
+        "note": "Entry price is recorded at 22:05 Dubai"
+      },
+      "price_marks": {
+        "at_decision": {
+          "bid": 0.0333,
+          "ask": 0.0335,
+          "last": 0.0333,
+          "seconds_after_boundary": 63.351
+        }
+      },
       "previous_trade": null,
       "today_realized_net_pnl": 0.0,
       "cumulative_net_pnl": -545.28,
