@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "record": "LEDGER",
-  "generated_at_utc": "2026-12-18T18:01:04.946755+00:00",
+  "generated_at_utc": "2026-12-19T18:05:05.418522+00:00",
   "start_equity": 10000.0,
   "fee_per_side": 0.001,
   "strategies": {
@@ -163,7 +163,14 @@
       "trades": 29,
       "wins": 6,
       "losses": 23,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-19",
+        "entry_price": 0.1258,
+        "entry_time_utc": "2026-12-19T18:05:00+00:00",
+        "tp_price": 0.130832,
+        "sl_price": 0.12265499999999999,
+        "expiry_utc": "2026-12-20T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-04",
@@ -437,7 +444,14 @@
       "trades": 29,
       "wins": 10,
       "losses": 19,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-19",
+        "entry_price": 0.1258,
+        "entry_time_utc": "2026-12-19T18:05:00+00:00",
+        "tp_price": 0.13429149999999998,
+        "sl_price": 0.1173085,
+        "expiry_utc": "2026-12-20T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-04",
@@ -711,7 +725,14 @@
       "trades": 14,
       "wins": 4,
       "losses": 10,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-19",
+        "entry_price": 0.0343,
+        "entry_time_utc": "2026-12-19T18:05:00+00:00",
+        "tp_price": 0.035671999999999995,
+        "sl_price": 0.03344249999999999,
+        "expiry_utc": "2026-12-20T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-02",
@@ -850,7 +871,14 @@
       "trades": 14,
       "wins": 6,
       "losses": 8,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-19",
+        "entry_price": 0.0343,
+        "entry_time_utc": "2026-12-19T18:05:00+00:00",
+        "tp_price": 0.036358,
+        "sl_price": 0.032584999999999996,
+        "expiry_utc": "2026-12-20T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-02",
@@ -1143,7 +1171,14 @@
       "trades": 29,
       "wins": 6,
       "losses": 23,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-19",
+        "entry_price": 0.1254,
+        "entry_time_utc": "2026-12-19T18:00:45.069112+00:00",
+        "tp_price": 0.130416,
+        "sl_price": 0.12226500000000001,
+        "expiry_utc": "2026-12-20T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-04",
@@ -1417,7 +1452,14 @@
       "trades": 29,
       "wins": 10,
       "losses": 19,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-19",
+        "entry_price": 0.1254,
+        "entry_time_utc": "2026-12-19T18:00:45.069112+00:00",
+        "tp_price": 0.1338645,
+        "sl_price": 0.11693550000000001,
+        "expiry_utc": "2026-12-20T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-04",
@@ -1691,7 +1733,14 @@
       "trades": 14,
       "wins": 4,
       "losses": 10,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-19",
+        "entry_price": 0.0344,
+        "entry_time_utc": "2026-12-19T18:00:46.156851+00:00",
+        "tp_price": 0.035776,
+        "sl_price": 0.03354,
+        "expiry_utc": "2026-12-20T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-02",
@@ -1830,7 +1879,14 @@
       "trades": 14,
       "wins": 6,
       "losses": 8,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-19",
+        "entry_price": 0.0344,
+        "entry_time_utc": "2026-12-19T18:00:46.156851+00:00",
+        "tp_price": 0.036464,
+        "sl_price": 0.03268,
+        "expiry_utc": "2026-12-20T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-02",
