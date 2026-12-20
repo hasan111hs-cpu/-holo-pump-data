@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "record": "SETTLEMENT",
+  "track": "instant",
+  "immutable": true,
+  "entry_boundary_utc": "2026-12-19T18:00:00+00:00",
+  "expiry_boundary_utc": "2026-12-20T18:00:00+00:00",
+  "settled_at_utc": "2026-12-20T18:00:50.913768+00:00",
+  "rules": "TP if high >= TP; SL if low <= SL; same minute = SL; else exit at OPEN of the next 18:00 UTC minute; net = exit*(1-fee)/(entry*(1+fee))-1",
+  "strategies": {
+    "SimpleP": {
+      "status": "NO_POSITION",
+      "decision": "NO TRADE"
+    },
+    "SimpleP2": {
+      "status": "NO_POSITION",
+      "decision": "NO TRADE"
+    },
+    "SimpleE": {
+      "status": "TP",
+      "ambiguous_same_minute": false,
+      "entry_price": 0.1254,
+      "entry_time_utc": "2026-12-19T18:00:45.069112+00:00",
+      "exit_price": 0.130416,
+      "exit_time_utc": "2026-12-19T19:30:00+00:00",
+      "exit_time_dubai": "2026-12-19T23:30:00+04:00",
+      "gross_return_pct": 4.0,
+      "net_return_pct": 3.7922,
+      "fee_per_side": 0.001,
+      "missing_minutes": 0,
+      "symbol": "ENAUSDT"
+    },
+    "SimpleE2": {
+      "status": "TP",
+      "ambiguous_same_minute": false,
+      "entry_price": 0.1254,
+      "entry_time_utc": "2026-12-19T18:00:45.069112+00:00",
+      "exit_price": 0.1338645,
+      "exit_time_utc": "2026-12-19T21:33:00+00:00",
+      "exit_time_dubai": "2026-12-20T01:33:00+04:00",
+      "gross_return_pct": 6.75,
+      "net_return_pct": 6.5367,
+      "fee_per_side": 0.001,
+      "missing_minutes": 0,
+      "symbol": "ENAUSDT"
+    },
+    "SimpleH": {
+      "status": "SL",
+      "ambiguous_same_minute": false,
+      "entry_price": 0.0344,
+      "entry_time_utc": "2026-12-19T18:00:46.156851+00:00",
+      "exit_price": 0.03354,
+      "exit_time_utc": "2026-12-20T03:08:00+00:00",
+      "exit_time_dubai": "2026-12-20T07:08:00+04:00",
+      "gross_return_pct": -2.5,
+      "net_return_pct": -2.6948,
+      "fee_per_side": 0.001,
+      "missing_minutes": 0,
+      "symbol": "HOLOUSDT"
+    },
+    "SimpleH2": {
+      "status": "TIME_EXIT",
+      "ambiguous_same_minute": false,
+      "entry_price": 0.0344,
+      "entry_time_utc": "2026-12-19T18:00:46.156851+00:00",
+      "exit_price": 0.0334,
+      "exit_time_utc": "2026-12-20T18:00:00+00:00",
+      "exit_time_dubai": "2026-12-20T22:00:00+04:00",
+      "gross_return_pct": -2.907,
+      "net_return_pct": -3.101,
+      "fee_per_side": 0.001,
+      "missing_minutes": 0,
+      "symbol": "HOLOUSDT"
+    }
+  }
+}
