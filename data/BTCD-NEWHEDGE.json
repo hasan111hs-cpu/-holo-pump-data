@@ -469,15 +469,6 @@
   },
   "retrievals": [
     {
-      "retrieved_at_utc": "2026-10-30T00:41:55.493654+00:00",
-      "attempt": 1,
-      "observation_count": 365,
-      "latest_observation_date": "2026-10-29",
-      "response_sha256": "595ea9b90dbe82b0e3f81ae5c1428fd31945b7ec43f372b9a50360f5fb28610d",
-      "source_status": "ok",
-      "canonical_for_execution_date": "2026-10-30"
-    },
-    {
       "retrieved_at_utc": "2026-10-31T00:31:39.870348+00:00",
       "attempt": 1,
       "observation_count": 365,
@@ -1007,6 +998,15 @@
       "response_sha256": "48005a046f8538e9f517704b7c6993fa4981abf8637661a7b84013709e2c1f7a",
       "source_status": "ok",
       "canonical_for_execution_date": "2026-12-20"
+    },
+    {
+      "retrieved_at_utc": "2026-12-21T00:17:09.497637+00:00",
+      "attempt": 1,
+      "observation_count": 364,
+      "latest_observation_date": "2026-12-19",
+      "response_sha256": "746e9b46f35770264900d5729c7b638fcb09ba2dbe673d1cce80a15a8f83304d",
+      "source_status": "ok",
+      "canonical_for_execution_date": "2026-12-21"
     }
   ],
   "canonical": {
