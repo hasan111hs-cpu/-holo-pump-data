@@ -465,18 +465,11 @@
     "2026-12-16": 54.48,
     "2026-12-17": 53.89,
     "2026-12-18": 54.14,
-    "2026-12-19": 54.58
+    "2026-12-19": 54.58,
+    "2026-12-20": 54.6,
+    "2026-12-21": 54.16
   },
   "retrievals": [
-    {
-      "retrieved_at_utc": "2026-10-31T00:31:39.870348+00:00",
-      "attempt": 1,
-      "observation_count": 365,
-      "latest_observation_date": "2026-10-30",
-      "response_sha256": "fb99b5351853845a1e454c1b2610906707084c307cceef37c6f4d05bc0e2baee",
-      "source_status": "ok",
-      "canonical_for_execution_date": "2026-10-31"
-    },
     {
       "retrieved_at_utc": "2026-11-01T01:41:20.178996+00:00",
       "attempt": 1,
@@ -1007,6 +1000,15 @@
       "response_sha256": "746e9b46f35770264900d5729c7b638fcb09ba2dbe673d1cce80a15a8f83304d",
       "source_status": "ok",
       "canonical_for_execution_date": "2026-12-21"
+    },
+    {
+      "retrieved_at_utc": "2026-12-22T01:47:56.841728+00:00",
+      "attempt": 1,
+      "observation_count": 365,
+      "latest_observation_date": "2026-12-21",
+      "response_sha256": "3a009934c832d5557bea1f36102dda76a4d8b8fd514ff71f2dff76d15909fce8",
+      "source_status": "ok",
+      "canonical_for_execution_date": "2026-12-22"
     }
   ],
   "canonical": {
@@ -2098,6 +2100,17 @@
       "btcd_direction": "UP_OR_FLAT",
       "btcd_multiplier": 1.0,
       "resolved_at_utc": "2026-12-20T22:42:24.933579+00:00"
+    },
+    "2026-12-22": {
+      "btcd_provider": "NEWHEDGE",
+      "btcd_convention": "CANONICAL_NEWHEDGE_DAILY",
+      "btcd_d_minus_1_date": "2026-12-21",
+      "btcd_d_minus_1": 54.16,
+      "btcd_d_minus_2_date": "2026-12-20",
+      "btcd_d_minus_2": 54.6,
+      "btcd_direction": "DOWN",
+      "btcd_multiplier": 1.15,
+      "resolved_at_utc": "2026-12-22T01:47:56.843800+00:00"
     }
   }
 }
