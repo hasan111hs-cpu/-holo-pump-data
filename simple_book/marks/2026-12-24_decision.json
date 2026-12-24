@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "record": "DECISION_PRICE_MARK",
+  "immutable": true,
+  "information_only": true,
+  "boundary_utc": "2026-12-24T18:00:00+00:00",
+  "note": "Live Binance Spot quote when the decision was made. An automatic market buy would fill at about the ask. Not used by the official ledger.",
+  "symbols": {
+    "PUMPUSDT": {
+      "status": "OK",
+      "bid": 0.003056,
+      "ask": 0.003057,
+      "last": 0.003057,
+      "fetched_at_utc": "2026-12-24T18:00:40.501352+00:00",
+      "seconds_after_boundary": 40.501
+    },
+    "ENAUSDT": {
+      "status": "OK",
+      "bid": 0.1318,
+      "ask": 0.1319,
+      "last": 0.1318,
+      "fetched_at_utc": "2026-12-24T18:00:41.733988+00:00",
+      "seconds_after_boundary": 41.734
+    },
+    "HOLOUSDT": {
+      "status": "OK",
+      "bid": 0.0334,
+      "ask": 0.0336,
+      "last": 0.0335,
+      "fetched_at_utc": "2026-12-24T18:00:42.757291+00:00",
+      "seconds_after_boundary": 42.757
+    }
+  }
+}

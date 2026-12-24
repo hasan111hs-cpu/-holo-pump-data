@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "generated_at_utc": "2026-12-24T18:00:39.109510+00:00",
+  "boundary_utc": "2026-12-24T18:00:00+00:00",
+  "boundary_dubai": "2026-12-24T22:00:00+04:00",
+  "signal_window_start_utc": "2026-12-23T18:00:00+00:00",
+  "signal_window_end_utc": "2026-12-24T18:00:00+00:00",
+  "latency_seconds_after_boundary": 39.11,
+  "live_deadline_utc": "2026-12-24T18:05:00+00:00",
+  "live_eligible": true,
+  "immutable": true,
+  "status": "OK",
+  "trigger_role": "PRIMARY_EXTERNAL",
+  "github_run_id": "51639523962",
+  "github_run_attempt": "1",
+  "script_started_at_utc": "2026-12-24T18:00:34.918639+00:00",
+  "symbols": {
+    "PUMPUSDT": {
+      "status": "OK",
+      "open": 0.002619,
+      "close": 0.003058,
+      "return_pct": 16.762122947689974,
+      "threshold_pct": 6.5,
+      "qualified": true,
+      "decision": "BUY",
+      "open_minute_utc": "2026-12-23T18:00:00+00:00",
+      "close_minute_utc": "2026-12-24T17:59:00+00:00",
+      "final_minute_close_time_ms": 1798135199999
+    },
+    "ENAUSDT": {
+      "status": "OK",
+      "open": 0.1272,
+      "close": 0.1317,
+      "return_pct": 3.5377358490566113,
+      "threshold_pct": 1.0,
+      "qualified": true,
+      "decision": "BUY",
+      "open_minute_utc": "2026-12-23T18:00:00+00:00",
+      "close_minute_utc": "2026-12-24T17:59:00+00:00",
+      "final_minute_close_time_ms": 1798135199999
+    },
+    "HOLOUSDT": {
+      "status": "OK",
+      "open": 0.0327,
+      "close": 0.0335,
+      "return_pct": 2.4464831804281495,
+      "threshold_pct": 2.0,
+      "qualified": true,
+      "decision": "BUY",
+      "open_minute_utc": "2026-12-23T18:00:00+00:00",
+      "close_minute_utc": "2026-12-24T17:59:00+00:00",
+      "final_minute_close_time_ms": 1798135199999
+    }
+  }
+}
