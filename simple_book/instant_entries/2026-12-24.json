@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "record": "INSTANT_ENTRY",
+  "immutable": true,
+  "comparison_only": true,
+  "boundary_utc": "2026-12-24T18:00:00+00:00",
+  "entry_rule": "Live Binance Spot ask when the decision was made (about 22:00:40 Dubai)",
+  "fee_per_side": 0.001,
+  "captured_at_utc": "2026-12-24T18:05:05.632560+00:00",
+  "strategies": {
+    "SimpleP": {
+      "symbol": "PUMPUSDT",
+      "decision": "BUY",
+      "status": "ENTERED",
+      "entry_price": 0.003057,
+      "entry_time_utc": "2026-12-24T18:00:40.501352+00:00",
+      "entry_source": "live_ask_at_decision",
+      "tp_price": 0.00317928,
+      "sl_price": 0.0029805749999999996,
+      "expiry_utc": "2026-12-25T18:00:00+00:00"
+    },
+    "SimpleP2": {
+      "symbol": "PUMPUSDT",
+      "decision": "BUY",
+      "status": "ENTERED",
+      "entry_price": 0.003057,
+      "entry_time_utc": "2026-12-24T18:00:40.501352+00:00",
+      "entry_source": "live_ask_at_decision",
+      "tp_price": 0.0031334249999999996,
+      "sl_price": 0.0028888649999999996,
+      "expiry_utc": "2026-12-25T18:00:00+00:00"
+    },
+    "SimpleE": {
+      "symbol": "ENAUSDT",
+      "decision": "BUY",
+      "status": "ENTERED",
+      "entry_price": 0.1319,
+      "entry_time_utc": "2026-12-24T18:00:41.733988+00:00",
+      "entry_source": "live_ask_at_decision",
+      "tp_price": 0.137176,
+      "sl_price": 0.12860249999999998,
+      "expiry_utc": "2026-12-25T18:00:00+00:00"
+    },
+    "SimpleE2": {
+      "symbol": "ENAUSDT",
+      "decision": "BUY",
+      "status": "ENTERED",
+      "entry_price": 0.1319,
+      "entry_time_utc": "2026-12-24T18:00:41.733988+00:00",
+      "entry_source": "live_ask_at_decision",
+      "tp_price": 0.14080324999999996,
+      "sl_price": 0.12299674999999999,
+      "expiry_utc": "2026-12-25T18:00:00+00:00"
+    },
+    "SimpleH": {
+      "symbol": "HOLOUSDT",
+      "decision": "BUY",
+      "status": "ENTERED",
+      "entry_price": 0.0336,
+      "entry_time_utc": "2026-12-24T18:00:42.757291+00:00",
+      "entry_source": "live_ask_at_decision",
+      "tp_price": 0.034943999999999996,
+      "sl_price": 0.03276,
+      "expiry_utc": "2026-12-25T18:00:00+00:00"
+    },
+    "SimpleH2": {
+      "symbol": "HOLOUSDT",
+      "decision": "BUY",
+      "status": "ENTERED",
+      "entry_price": 0.0336,
+      "entry_time_utc": "2026-12-24T18:00:42.757291+00:00",
+      "entry_source": "live_ask_at_decision",
+      "tp_price": 0.035616,
+      "sl_price": 0.03192,
+      "expiry_utc": "2026-12-25T18:00:00+00:00"
+    }
+  }
+}
