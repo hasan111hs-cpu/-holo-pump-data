@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "record": "MINUTE_PRICE_MARK",
+  "immutable": true,
+  "information_only": true,
+  "boundary_utc": "2026-12-25T18:00:00+00:00",
+  "note": "Open of the Binance Spot 1m candle at each Dubai time. 22:05 is the official entry.",
+  "symbols": {
+    "PUMPUSDT": {
+      "status": "OK",
+      "open_dubai": {
+        "22:00": 0.003097,
+        "22:01": 0.003102,
+        "22:02": 0.003104,
+        "22:05": 0.0031
+      }
+    },
+    "ENAUSDT": {
+      "status": "OK",
+      "open_dubai": {
+        "22:00": 0.1269,
+        "22:01": 0.1269,
+        "22:02": 0.127,
+        "22:05": 0.127
+      }
+    },
+    "HOLOUSDT": {
+      "status": "OK",
+      "open_dubai": {
+        "22:00": 0.0334,
+        "22:01": 0.0334,
+        "22:02": 0.0334,
+        "22:05": 0.0334
+      }
+    }
+  }
+}
