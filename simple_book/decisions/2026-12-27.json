@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "record": "DECISION",
+  "immutable": true,
+  "boundary_utc": "2026-12-27T18:00:00+00:00",
+  "boundary_dubai": "2026-12-27T22:00:00+04:00",
+  "decided_at_utc": "2026-12-27T18:00:42.426179+00:00",
+  "signal_file": "simple_fast/2026-12-27.json",
+  "signal_valid": true,
+  "signal_check": "valid",
+  "signal_generated_at_utc": "2026-12-27T18:00:42.367149+00:00",
+  "signal_latency_seconds": 42.367,
+  "strategies": {
+    "SimpleP": {
+      "symbol": "PUMPUSDT",
+      "gate_pct": 6.5,
+      "tp_pct": 4.0,
+      "sl_pct": 2.5,
+      "decision": "BUY",
+      "return_pct": 13.883431565160453,
+      "reason": "24h return +13.88% is at or above the +6.5% gate"
+    },
+    "SimpleP2": {
+      "symbol": "PUMPUSDT",
+      "gate_pct": 6.5,
+      "tp_pct": 2.5,
+      "sl_pct": 5.5,
+      "decision": "BUY",
+      "return_pct": 13.883431565160453,
+      "reason": "24h return +13.88% is at or above the +6.5% gate"
+    },
+    "SimpleE": {
+      "symbol": "ENAUSDT",
+      "gate_pct": 1.0,
+      "tp_pct": 4.0,
+      "sl_pct": 2.5,
+      "decision": "BUY",
+      "return_pct": 2.8749028749028627,
+      "reason": "24h return +2.87% is at or above the +1.0% gate"
+    },
+    "SimpleE2": {
+      "symbol": "ENAUSDT",
+      "gate_pct": 1.0,
+      "tp_pct": 6.75,
+      "sl_pct": 6.75,
+      "decision": "BUY",
+      "return_pct": 2.8749028749028627,
+      "reason": "24h return +2.87% is at or above the +1.0% gate"
+    },
+    "SimpleH": {
+      "symbol": "HOLOUSDT",
+      "gate_pct": 2.0,
+      "tp_pct": 4.0,
+      "sl_pct": 2.5,
+      "decision": "NO TRADE",
+      "return_pct": 1.197604790419149,
+      "reason": "24h return +1.20% is below the +2.0% gate"
+    },
+    "SimpleH2": {
+      "symbol": "HOLOUSDT",
+      "gate_pct": 2.0,
+      "tp_pct": 6.0,
+      "sl_pct": 5.0,
+      "decision": "NO TRADE",
+      "return_pct": 1.197604790419149,
+      "reason": "24h return +1.20% is below the +2.0% gate"
+    }
+  }
+}
