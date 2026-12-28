@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "record": "SETTLEMENT",
+  "track": "instant",
+  "immutable": true,
+  "entry_boundary_utc": "2026-12-27T18:00:00+00:00",
+  "expiry_boundary_utc": "2026-12-28T18:00:00+00:00",
+  "settled_at_utc": "2026-12-28T18:00:55.503579+00:00",
+  "rules": "TP if high >= TP; SL if low <= SL; same minute = SL; else exit at OPEN of the next 18:00 UTC minute; net = exit*(1-fee)/(entry*(1+fee))-1",
+  "strategies": {
+    "SimpleP": {
+      "status": "SL",
+      "ambiguous_same_minute": false,
+      "entry_price": 0.003488,
+      "entry_time_utc": "2026-12-27T18:00:43.233788+00:00",
+      "exit_price": 0.0034008000000000003,
+      "exit_time_utc": "2026-12-27T19:29:00+00:00",
+      "exit_time_dubai": "2026-12-27T23:29:00+04:00",
+      "gross_return_pct": -2.5,
+      "net_return_pct": -2.6948,
+      "fee_per_side": 0.001,
+      "missing_minutes": 0,
+      "symbol": "PUMPUSDT"
+    },
+    "SimpleP2": {
+      "status": "SL",
+      "ambiguous_same_minute": false,
+      "entry_price": 0.003488,
+      "entry_time_utc": "2026-12-27T18:00:43.233788+00:00",
+      "exit_price": 0.0032961600000000002,
+      "exit_time_utc": "2026-12-28T00:10:00+00:00",
+      "exit_time_dubai": "2026-12-28T04:10:00+04:00",
+      "gross_return_pct": -5.5,
+      "net_return_pct": -5.6888,
+      "fee_per_side": 0.001,
+      "missing_minutes": 0,
+      "symbol": "PUMPUSDT"
+    },
+    "SimpleE": {
+      "status": "SL",
+      "ambiguous_same_minute": false,
+      "entry_price": 0.1325,
+      "entry_time_utc": "2026-12-27T18:00:44.028179+00:00",
+      "exit_price": 0.1291875,
+      "exit_time_utc": "2026-12-27T20:46:00+00:00",
+      "exit_time_dubai": "2026-12-28T00:46:00+04:00",
+      "gross_return_pct": -2.5,
+      "net_return_pct": -2.6948,
+      "fee_per_side": 0.001,
+      "missing_minutes": 0,
+      "symbol": "ENAUSDT"
+    },
+    "SimpleE2": {
+      "status": "SL",
+      "ambiguous_same_minute": false,
+      "entry_price": 0.1325,
+      "entry_time_utc": "2026-12-27T18:00:44.028179+00:00",
+      "exit_price": 0.12355625,
+      "exit_time_utc": "2026-12-28T02:46:00+00:00",
+      "exit_time_dubai": "2026-12-28T06:46:00+04:00",
+      "gross_return_pct": -6.75,
+      "net_return_pct": -6.9363,
+      "fee_per_side": 0.001,
+      "missing_minutes": 0,
+      "symbol": "ENAUSDT"
+    },
+    "SimpleH": {
+      "status": "NO_POSITION",
+      "decision": "NO TRADE"
+    },
+    "SimpleH2": {
+      "status": "NO_POSITION",
+      "decision": "NO TRADE"
+    }
+  }
+}
