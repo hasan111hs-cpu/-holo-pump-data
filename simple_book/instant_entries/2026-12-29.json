@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "record": "INSTANT_ENTRY",
+  "immutable": true,
+  "comparison_only": true,
+  "boundary_utc": "2026-12-29T18:00:00+00:00",
+  "entry_rule": "Live Binance Spot ask when the decision was made (about 22:00:40 Dubai)",
+  "fee_per_side": 0.001,
+  "captured_at_utc": "2026-12-29T18:05:04.697845+00:00",
+  "strategies": {
+    "SimpleP": {
+      "symbol": "PUMPUSDT",
+      "decision": "BUY",
+      "status": "ENTERED",
+      "entry_price": 0.003412,
+      "entry_time_utc": "2026-12-29T18:00:44.474324+00:00",
+      "entry_source": "live_ask_at_decision",
+      "tp_price": 0.00354848,
+      "sl_price": 0.0033267,
+      "expiry_utc": "2026-12-30T18:00:00+00:00"
+    },
+    "SimpleP2": {
+      "symbol": "PUMPUSDT",
+      "decision": "BUY",
+      "status": "ENTERED",
+      "entry_price": 0.003412,
+      "entry_time_utc": "2026-12-29T18:00:44.474324+00:00",
+      "entry_source": "live_ask_at_decision",
+      "tp_price": 0.0034972999999999996,
+      "sl_price": 0.00322434,
+      "expiry_utc": "2026-12-30T18:00:00+00:00"
+    },
+    "SimpleE": {
+      "symbol": "ENAUSDT",
+      "decision": "NO TRADE",
+      "status": "NO_POSITION"
+    },
+    "SimpleE2": {
+      "symbol": "ENAUSDT",
+      "decision": "NO TRADE",
+      "status": "NO_POSITION"
+    },
+    "SimpleH": {
+      "symbol": "HOLOUSDT",
+      "decision": "NO TRADE",
+      "status": "NO_POSITION"
+    },
+    "SimpleH2": {
+      "symbol": "HOLOUSDT",
+      "decision": "NO TRADE",
+      "status": "NO_POSITION"
+    }
+  }
+}
