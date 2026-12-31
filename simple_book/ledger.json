@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "record": "LEDGER",
-  "generated_at_utc": "2026-12-30T18:05:05.766650+00:00",
+  "generated_at_utc": "2026-12-31T18:00:59.121805+00:00",
   "start_equity": 10000.0,
   "fee_per_side": 0.001,
   "strategies": {
@@ -213,18 +213,11 @@
     },
     "SimpleE": {
       "symbol": "ENAUSDT",
-      "equity": 6780.99,
-      "trades": 35,
-      "wins": 9,
+      "equity": 7038.14,
+      "trades": 36,
+      "wins": 10,
       "losses": 26,
-      "open_position": {
-        "entry_date": "2026-12-30",
-        "entry_price": 0.1227,
-        "entry_time_utc": "2026-12-30T18:05:00+00:00",
-        "tp_price": 0.127608,
-        "sl_price": 0.1196325,
-        "expiry_utc": "2026-12-31T18:00:00+00:00"
-      },
+      "open_position": null,
       "history": [
         {
           "entry_date": "2026-10-04",
@@ -540,26 +533,28 @@
           "net_return_pct": -2.6948,
           "net_pnl": -187.79,
           "equity_after": 6780.99
+        },
+        {
+          "entry_date": "2026-12-30",
+          "status": "TP",
+          "entry_price": 0.1227,
+          "exit_price": 0.127608,
+          "net_return_pct": 3.7922,
+          "net_pnl": 257.15,
+          "equity_after": 7038.14
         }
       ],
-      "cumulative_net_pnl": -3219.01,
-      "cumulative_return_pct": -32.1901,
-      "win_rate_pct": 25.71
+      "cumulative_net_pnl": -2961.86,
+      "cumulative_return_pct": -29.6186,
+      "win_rate_pct": 27.78
     },
     "SimpleE2": {
       "symbol": "ENAUSDT",
-      "equity": 6031.23,
-      "trades": 35,
-      "wins": 13,
+      "equity": 6425.47,
+      "trades": 36,
+      "wins": 14,
       "losses": 22,
-      "open_position": {
-        "entry_date": "2026-12-30",
-        "entry_price": 0.1227,
-        "entry_time_utc": "2026-12-30T18:05:00+00:00",
-        "tp_price": 0.13098225,
-        "sl_price": 0.11441775,
-        "expiry_utc": "2026-12-31T18:00:00+00:00"
-      },
+      "open_position": null,
       "history": [
         {
           "entry_date": "2026-10-04",
@@ -875,11 +870,20 @@
           "net_return_pct": -6.9363,
           "net_pnl": -449.52,
           "equity_after": 6031.23
+        },
+        {
+          "entry_date": "2026-12-30",
+          "status": "TP",
+          "entry_price": 0.1227,
+          "exit_price": 0.13098225,
+          "net_return_pct": 6.5367,
+          "net_pnl": 394.24,
+          "equity_after": 6425.47
         }
       ],
-      "cumulative_net_pnl": -3968.77,
-      "cumulative_return_pct": -39.6877,
-      "win_rate_pct": 37.14
+      "cumulative_net_pnl": -3574.53,
+      "cumulative_return_pct": -35.7453,
+      "win_rate_pct": 38.89
     },
     "SimpleH": {
       "symbol": "HOLOUSDT",
@@ -1441,18 +1445,11 @@
     },
     "SimpleE": {
       "symbol": "ENAUSDT",
-      "equity": 6791.53,
-      "trades": 35,
-      "wins": 9,
+      "equity": 7049.08,
+      "trades": 36,
+      "wins": 10,
       "losses": 26,
-      "open_position": {
-        "entry_date": "2026-12-30",
-        "entry_price": 0.1229,
-        "entry_time_utc": "2026-12-30T18:00:46.971602+00:00",
-        "tp_price": 0.127816,
-        "sl_price": 0.11982749999999999,
-        "expiry_utc": "2026-12-31T18:00:00+00:00"
-      },
+      "open_position": null,
       "history": [
         {
           "entry_date": "2026-10-04",
@@ -1768,26 +1765,28 @@
           "net_return_pct": -2.6948,
           "net_pnl": -188.09,
           "equity_after": 6791.53
+        },
+        {
+          "entry_date": "2026-12-30",
+          "status": "TP",
+          "entry_price": 0.1229,
+          "exit_price": 0.127816,
+          "net_return_pct": 3.7922,
+          "net_pnl": 257.55,
+          "equity_after": 7049.08
         }
       ],
-      "cumulative_net_pnl": -3208.47,
-      "cumulative_return_pct": -32.0847,
-      "win_rate_pct": 25.71
+      "cumulative_net_pnl": -2950.92,
+      "cumulative_return_pct": -29.5092,
+      "win_rate_pct": 27.78
     },
     "SimpleE2": {
       "symbol": "ENAUSDT",
-      "equity": 6342.08,
-      "trades": 35,
-      "wins": 13,
+      "equity": 6756.64,
+      "trades": 36,
+      "wins": 14,
       "losses": 22,
-      "open_position": {
-        "entry_date": "2026-12-30",
-        "entry_price": 0.1229,
-        "entry_time_utc": "2026-12-30T18:00:46.971602+00:00",
-        "tp_price": 0.13119574999999997,
-        "sl_price": 0.11460424999999999,
-        "expiry_utc": "2026-12-31T18:00:00+00:00"
-      },
+      "open_position": null,
       "history": [
         {
           "entry_date": "2026-10-04",
@@ -2103,11 +2102,20 @@
           "net_return_pct": -6.9363,
           "net_pnl": -472.69,
           "equity_after": 6342.08
+        },
+        {
+          "entry_date": "2026-12-30",
+          "status": "TP",
+          "entry_price": 0.1229,
+          "exit_price": 0.13119574999999997,
+          "net_return_pct": 6.5367,
+          "net_pnl": 414.56,
+          "equity_after": 6756.64
         }
       ],
-      "cumulative_net_pnl": -3657.92,
-      "cumulative_return_pct": -36.5792,
-      "win_rate_pct": 37.14
+      "cumulative_net_pnl": -3243.36,
+      "cumulative_return_pct": -32.4336,
+      "win_rate_pct": 38.89
     },
     "SimpleH": {
       "symbol": "HOLOUSDT",
