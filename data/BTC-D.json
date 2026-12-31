@@ -8508,5 +8508,15 @@
     "total_volume_usd": 56093785865.55216,
     "market_cap_change_percentage_24h_usd": -1.6125507690409828,
     "source": "CoinGecko /api/v3/global"
+  },
+  {
+    "fetched_at_utc": "2026-12-31T00:38:10.193486+00:00",
+    "source_updated_at_unix": 1798677115,
+    "source_updated_at_utc": "2026-12-31T00:31:55+00:00",
+    "btc_dominance_pct": 54.96438055660449,
+    "total_market_cap_usd": 1853061530195.9307,
+    "total_volume_usd": 64484005288.60029,
+    "market_cap_change_percentage_24h_usd": 1.1273776492465402,
+    "source": "CoinGecko /api/v3/global"
   }
 ]
