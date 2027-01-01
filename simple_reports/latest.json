@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "record": "REPORT",
-  "report_date": "2026-12-31",
-  "boundary_utc": "2026-12-31T18:00:00+00:00",
-  "boundary_dubai": "2026-12-31T22:00:00+04:00",
-  "generated_at_utc": "2026-12-31T18:00:59.128583+00:00",
-  "stage": "FINAL",
-  "final": true,
+  "report_date": "2027-01-01",
+  "boundary_utc": "2027-01-01T18:00:00+00:00",
+  "boundary_dubai": "2027-01-01T22:00:00+04:00",
+  "generated_at_utc": "2027-01-01T18:00:40.301915+00:00",
+  "stage": "DECISIONS_MADE_ENTRY_PENDING",
+  "final": false,
   "signal_valid": true,
-  "signal_generated_at_utc": "2026-12-31T18:00:50.219160+00:00",
+  "signal_generated_at_utc": "2027-01-01T18:00:36.890053+00:00",
   "rules": {
     "entry": "Binance Spot price at 22:05 Dubai (open of the 18:05 UTC 1m candle)",
     "fee_per_side": 0.001,
@@ -20,12 +20,12 @@
   "totals": {
     "entry_2205": {
       "cumulative_net_pnl": -9321.81,
-      "today_realized_net_pnl": 651.39,
+      "today_realized_net_pnl": 0.0,
       "trades": 128
     },
     "entry_instant": {
       "cumulative_net_pnl": -9688.88,
-      "today_realized_net_pnl": 672.11,
+      "today_realized_net_pnl": 0.0,
       "trades": 128
     }
   },
@@ -36,8 +36,8 @@
       "tp_pct": 4.0,
       "sl_pct": 2.5,
       "decision": "NO TRADE",
-      "reason": "24h return +5.90% is below the +6.5% gate",
-      "return_pct": 5.896088733216587,
+      "reason": "24h return +5.65% is below the +6.5% gate",
+      "return_pct": 5.652054039150811,
       "entry": null,
       "price_marks": null,
       "previous_trade": null,
@@ -67,8 +67,8 @@
       "tp_pct": 2.5,
       "sl_pct": 5.5,
       "decision": "NO TRADE",
-      "reason": "24h return +5.90% is below the +6.5% gate",
-      "return_pct": 5.896088733216587,
+      "reason": "24h return +5.65% is below the +6.5% gate",
+      "return_pct": 5.652054039150811,
       "entry": null,
       "price_marks": null,
       "previous_trade": null,
@@ -97,21 +97,23 @@
       "gate_pct": 1.0,
       "tp_pct": 4.0,
       "sl_pct": 2.5,
-      "decision": "NO TRADE",
-      "reason": "24h return -1.71% is below the +1.0% gate",
-      "return_pct": -1.7073170731707332,
-      "entry": null,
-      "price_marks": null,
-      "previous_trade": {
-        "status": "TP",
-        "ambiguous_same_minute": false,
-        "entry_price": 0.1227,
-        "exit_price": 0.127608,
-        "exit_time_dubai": "2026-12-31T02:11:00+04:00",
-        "gross_return_pct": 4.0,
-        "net_return_pct": 3.7922
+      "decision": "BUY",
+      "reason": "24h return +8.27% is at or above the +1.0% gate",
+      "return_pct": 8.271298593879228,
+      "entry": {
+        "status": "PENDING",
+        "note": "Entry price is recorded at 22:05 Dubai"
       },
-      "today_realized_net_pnl": 257.15,
+      "price_marks": {
+        "at_decision": {
+          "bid": 0.131,
+          "ask": 0.1311,
+          "last": 0.131,
+          "seconds_after_boundary": 39.196
+        }
+      },
+      "previous_trade": null,
+      "today_realized_net_pnl": 0.0,
       "cumulative_net_pnl": -2961.86,
       "equity": 7038.14,
       "trades": 36,
@@ -121,14 +123,8 @@
       "open_position": null,
       "instant": {
         "entry": null,
-        "previous_trade": {
-          "status": "TP",
-          "ambiguous_same_minute": false,
-          "entry_price": 0.1229,
-          "exit_price": 0.127816,
-          "net_return_pct": 3.7922
-        },
-        "today_realized_net_pnl": 257.55,
+        "previous_trade": null,
+        "today_realized_net_pnl": 0.0,
         "cumulative_net_pnl": -2950.92,
         "equity": 7049.08,
         "trades": 36,
@@ -142,21 +138,23 @@
       "gate_pct": 1.0,
       "tp_pct": 6.75,
       "sl_pct": 6.75,
-      "decision": "NO TRADE",
-      "reason": "24h return -1.71% is below the +1.0% gate",
-      "return_pct": -1.7073170731707332,
-      "entry": null,
-      "price_marks": null,
-      "previous_trade": {
-        "status": "TP",
-        "ambiguous_same_minute": false,
-        "entry_price": 0.1227,
-        "exit_price": 0.13098225,
-        "exit_time_dubai": "2026-12-31T04:36:00+04:00",
-        "gross_return_pct": 6.75,
-        "net_return_pct": 6.5367
+      "decision": "BUY",
+      "reason": "24h return +8.27% is at or above the +1.0% gate",
+      "return_pct": 8.271298593879228,
+      "entry": {
+        "status": "PENDING",
+        "note": "Entry price is recorded at 22:05 Dubai"
       },
-      "today_realized_net_pnl": 394.24,
+      "price_marks": {
+        "at_decision": {
+          "bid": 0.131,
+          "ask": 0.1311,
+          "last": 0.131,
+          "seconds_after_boundary": 39.196
+        }
+      },
+      "previous_trade": null,
+      "today_realized_net_pnl": 0.0,
       "cumulative_net_pnl": -3574.53,
       "equity": 6425.47,
       "trades": 36,
@@ -166,14 +164,8 @@
       "open_position": null,
       "instant": {
         "entry": null,
-        "previous_trade": {
-          "status": "TP",
-          "ambiguous_same_minute": false,
-          "entry_price": 0.1229,
-          "exit_price": 0.13119574999999997,
-          "net_return_pct": 6.5367
-        },
-        "today_realized_net_pnl": 414.56,
+        "previous_trade": null,
+        "today_realized_net_pnl": 0.0,
         "cumulative_net_pnl": -3243.36,
         "equity": 6756.64,
         "trades": 36,
@@ -188,8 +180,8 @@
       "tp_pct": 4.0,
       "sl_pct": 2.5,
       "decision": "NO TRADE",
-      "reason": "24h return -1.71% is below the +2.0% gate",
-      "return_pct": -1.7142857142857237,
+      "reason": "24h return -2.33% is below the +2.0% gate",
+      "return_pct": -2.3255813953488413,
       "entry": null,
       "price_marks": null,
       "previous_trade": null,
@@ -219,8 +211,8 @@
       "tp_pct": 6.0,
       "sl_pct": 5.0,
       "decision": "NO TRADE",
-      "reason": "24h return -1.71% is below the +2.0% gate",
-      "return_pct": -1.7142857142857237,
+      "reason": "24h return -2.33% is below the +2.0% gate",
+      "return_pct": -2.3255813953488413,
       "entry": null,
       "price_marks": null,
       "previous_trade": null,
