@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "record": "LEDGER",
-  "generated_at_utc": "2026-12-31T18:00:59.121805+00:00",
+  "generated_at_utc": "2027-01-01T18:05:04.603036+00:00",
   "start_equity": 10000.0,
   "fee_per_side": 0.001,
   "strategies": {
@@ -217,7 +217,14 @@
       "trades": 36,
       "wins": 10,
       "losses": 26,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2027-01-01",
+        "entry_price": 0.1312,
+        "entry_time_utc": "2027-01-01T18:05:00+00:00",
+        "tp_price": 0.136448,
+        "sl_price": 0.12792,
+        "expiry_utc": "2027-01-02T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-04",
@@ -554,7 +561,14 @@
       "trades": 36,
       "wins": 14,
       "losses": 22,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2027-01-01",
+        "entry_price": 0.1312,
+        "entry_time_utc": "2027-01-01T18:05:00+00:00",
+        "tp_price": 0.14005599999999999,
+        "sl_price": 0.12234400000000001,
+        "expiry_utc": "2027-01-02T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-04",
@@ -1449,7 +1463,14 @@
       "trades": 36,
       "wins": 10,
       "losses": 26,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2027-01-01",
+        "entry_price": 0.1311,
+        "entry_time_utc": "2027-01-01T18:00:39.196205+00:00",
+        "tp_price": 0.136344,
+        "sl_price": 0.12782249999999998,
+        "expiry_utc": "2027-01-02T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-04",
@@ -1786,7 +1807,14 @@
       "trades": 36,
       "wins": 14,
       "losses": 22,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2027-01-01",
+        "entry_price": 0.1311,
+        "entry_time_utc": "2027-01-01T18:00:39.196205+00:00",
+        "tp_price": 0.13994924999999997,
+        "sl_price": 0.12225074999999999,
+        "expiry_utc": "2027-01-02T18:00:00+00:00"
+      },
       "history": [
         {
           "entry_date": "2026-10-04",
