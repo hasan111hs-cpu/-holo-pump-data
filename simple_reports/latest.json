@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "record": "REPORT",
-  "report_date": "2027-01-01",
-  "boundary_utc": "2027-01-01T18:00:00+00:00",
-  "boundary_dubai": "2027-01-01T22:00:00+04:00",
-  "generated_at_utc": "2027-01-01T18:05:04.609713+00:00",
+  "report_date": "2027-01-02",
+  "boundary_utc": "2027-01-02T18:00:00+00:00",
+  "boundary_dubai": "2027-01-02T22:00:00+04:00",
+  "generated_at_utc": "2027-01-02T18:00:43.586535+00:00",
   "stage": "FINAL",
   "final": true,
   "signal_valid": true,
-  "signal_generated_at_utc": "2027-01-01T18:00:36.890053+00:00",
+  "signal_generated_at_utc": "2027-01-02T18:00:35.233977+00:00",
   "rules": {
     "entry": "Binance Spot price at 22:05 Dubai (open of the 18:05 UTC 1m candle)",
     "fee_per_side": 0.001,
@@ -19,14 +19,14 @@
   },
   "totals": {
     "entry_2205": {
-      "cumulative_net_pnl": -9321.81,
-      "today_realized_net_pnl": 0.0,
-      "trades": 128
+      "cumulative_net_pnl": -9957.16,
+      "today_realized_net_pnl": -635.35,
+      "trades": 130
     },
     "entry_instant": {
-      "cumulative_net_pnl": -9688.88,
-      "today_realized_net_pnl": 0.0,
-      "trades": 128
+      "cumulative_net_pnl": -10347.5,
+      "today_realized_net_pnl": -658.62,
+      "trades": 130
     }
   },
   "strategies": {
@@ -36,8 +36,8 @@
       "tp_pct": 4.0,
       "sl_pct": 2.5,
       "decision": "NO TRADE",
-      "reason": "24h return +5.65% is below the +6.5% gate",
-      "return_pct": 5.652054039150811,
+      "reason": "24h return -6.94% is below the +6.5% gate",
+      "return_pct": -6.939733889903477,
       "entry": null,
       "price_marks": null,
       "previous_trade": null,
@@ -67,8 +67,8 @@
       "tp_pct": 2.5,
       "sl_pct": 5.5,
       "decision": "NO TRADE",
-      "reason": "24h return +5.65% is below the +6.5% gate",
-      "return_pct": 5.652054039150811,
+      "reason": "24h return -6.94% is below the +6.5% gate",
+      "return_pct": -6.939733889903477,
       "entry": null,
       "price_marks": null,
       "previous_trade": null,
@@ -97,65 +97,44 @@
       "gate_pct": 1.0,
       "tp_pct": 4.0,
       "sl_pct": 2.5,
-      "decision": "BUY",
-      "reason": "24h return +8.27% is at or above the +1.0% gate",
-      "return_pct": 8.271298593879228,
-      "entry": {
-        "status": "ENTERED",
+      "decision": "NO TRADE",
+      "reason": "24h return -12.90% is below the +1.0% gate",
+      "return_pct": -12.900763358778633,
+      "entry": null,
+      "price_marks": null,
+      "previous_trade": {
+        "status": "SL",
+        "ambiguous_same_minute": false,
         "entry_price": 0.1312,
-        "entry_time_utc": "2027-01-01T18:05:00+00:00",
-        "entry_time_dubai": "2027-01-01T22:05:00+04:00",
-        "tp_price": 0.136448,
-        "sl_price": 0.12792,
-        "expiry_utc": "2027-01-02T18:00:00+00:00"
+        "exit_price": 0.12792,
+        "exit_time_dubai": "2027-01-02T00:48:00+04:00",
+        "gross_return_pct": -2.5,
+        "net_return_pct": -2.6948
       },
-      "price_marks": {
-        "at_decision": {
-          "bid": 0.131,
-          "ask": 0.1311,
-          "last": 0.131,
-          "seconds_after_boundary": 39.196
-        },
-        "open_dubai": {
-          "22:00": 0.131,
-          "22:01": 0.1311,
-          "22:02": 0.1312,
-          "22:05": 0.1312
-        }
-      },
-      "previous_trade": null,
-      "today_realized_net_pnl": 0.0,
-      "cumulative_net_pnl": -2961.86,
-      "equity": 7038.14,
-      "trades": 36,
+      "today_realized_net_pnl": -189.66,
+      "cumulative_net_pnl": -3151.52,
+      "equity": 6848.48,
+      "trades": 37,
       "wins": 10,
-      "losses": 26,
-      "win_rate_pct": 27.78,
-      "open_position": {
-        "entry_date": "2027-01-01",
-        "entry_price": 0.1312,
-        "entry_time_utc": "2027-01-01T18:05:00+00:00",
-        "tp_price": 0.136448,
-        "sl_price": 0.12792,
-        "expiry_utc": "2027-01-02T18:00:00+00:00"
-      },
+      "losses": 27,
+      "win_rate_pct": 27.03,
+      "open_position": null,
       "instant": {
-        "entry": {
-          "status": "ENTERED",
+        "entry": null,
+        "previous_trade": {
+          "status": "SL",
+          "ambiguous_same_minute": false,
           "entry_price": 0.1311,
-          "entry_time_utc": "2027-01-01T18:00:39.196205+00:00",
-          "entry_source": "live_ask_at_decision",
-          "tp_price": 0.136344,
-          "sl_price": 0.12782249999999998
+          "exit_price": 0.12782249999999998,
+          "net_return_pct": -2.6948
         },
-        "previous_trade": null,
-        "today_realized_net_pnl": 0.0,
-        "cumulative_net_pnl": -2950.92,
-        "equity": 7049.08,
-        "trades": 36,
+        "today_realized_net_pnl": -189.96,
+        "cumulative_net_pnl": -3140.88,
+        "equity": 6859.12,
+        "trades": 37,
         "wins": 10,
-        "losses": 26,
-        "win_rate_pct": 27.78
+        "losses": 27,
+        "win_rate_pct": 27.03
       }
     },
     "SimpleE2": {
@@ -163,65 +142,44 @@
       "gate_pct": 1.0,
       "tp_pct": 6.75,
       "sl_pct": 6.75,
-      "decision": "BUY",
-      "reason": "24h return +8.27% is at or above the +1.0% gate",
-      "return_pct": 8.271298593879228,
-      "entry": {
-        "status": "ENTERED",
+      "decision": "NO TRADE",
+      "reason": "24h return -12.90% is below the +1.0% gate",
+      "return_pct": -12.900763358778633,
+      "entry": null,
+      "price_marks": null,
+      "previous_trade": {
+        "status": "SL",
+        "ambiguous_same_minute": false,
         "entry_price": 0.1312,
-        "entry_time_utc": "2027-01-01T18:05:00+00:00",
-        "entry_time_dubai": "2027-01-01T22:05:00+04:00",
-        "tp_price": 0.14005599999999999,
-        "sl_price": 0.12234400000000001,
-        "expiry_utc": "2027-01-02T18:00:00+00:00"
+        "exit_price": 0.12234400000000001,
+        "exit_time_dubai": "2027-01-02T04:05:00+04:00",
+        "gross_return_pct": -6.75,
+        "net_return_pct": -6.9363
       },
-      "price_marks": {
-        "at_decision": {
-          "bid": 0.131,
-          "ask": 0.1311,
-          "last": 0.131,
-          "seconds_after_boundary": 39.196
-        },
-        "open_dubai": {
-          "22:00": 0.131,
-          "22:01": 0.1311,
-          "22:02": 0.1312,
-          "22:05": 0.1312
-        }
-      },
-      "previous_trade": null,
-      "today_realized_net_pnl": 0.0,
-      "cumulative_net_pnl": -3574.53,
-      "equity": 6425.47,
-      "trades": 36,
+      "today_realized_net_pnl": -445.69,
+      "cumulative_net_pnl": -4020.22,
+      "equity": 5979.78,
+      "trades": 37,
       "wins": 14,
-      "losses": 22,
-      "win_rate_pct": 38.89,
-      "open_position": {
-        "entry_date": "2027-01-01",
-        "entry_price": 0.1312,
-        "entry_time_utc": "2027-01-01T18:05:00+00:00",
-        "tp_price": 0.14005599999999999,
-        "sl_price": 0.12234400000000001,
-        "expiry_utc": "2027-01-02T18:00:00+00:00"
-      },
+      "losses": 23,
+      "win_rate_pct": 37.84,
+      "open_position": null,
       "instant": {
-        "entry": {
-          "status": "ENTERED",
+        "entry": null,
+        "previous_trade": {
+          "status": "SL",
+          "ambiguous_same_minute": false,
           "entry_price": 0.1311,
-          "entry_time_utc": "2027-01-01T18:00:39.196205+00:00",
-          "entry_source": "live_ask_at_decision",
-          "tp_price": 0.13994924999999997,
-          "sl_price": 0.12225074999999999
+          "exit_price": 0.12225074999999999,
+          "net_return_pct": -6.9363
         },
-        "previous_trade": null,
-        "today_realized_net_pnl": 0.0,
-        "cumulative_net_pnl": -3243.36,
-        "equity": 6756.64,
-        "trades": 36,
+        "today_realized_net_pnl": -468.66,
+        "cumulative_net_pnl": -3712.02,
+        "equity": 6287.98,
+        "trades": 37,
         "wins": 14,
-        "losses": 22,
-        "win_rate_pct": 38.89
+        "losses": 23,
+        "win_rate_pct": 37.84
       }
     },
     "SimpleH": {
@@ -230,8 +188,8 @@
       "tp_pct": 4.0,
       "sl_pct": 2.5,
       "decision": "NO TRADE",
-      "reason": "24h return -2.33% is below the +2.0% gate",
-      "return_pct": -2.3255813953488413,
+      "reason": "24h return -3.87% is below the +2.0% gate",
+      "return_pct": -3.8690476190476053,
       "entry": null,
       "price_marks": null,
       "previous_trade": null,
@@ -261,8 +219,8 @@
       "tp_pct": 6.0,
       "sl_pct": 5.0,
       "decision": "NO TRADE",
-      "reason": "24h return -2.33% is below the +2.0% gate",
-      "return_pct": -2.3255813953488413,
+      "reason": "24h return -3.87% is below the +2.0% gate",
+      "return_pct": -3.8690476190476053,
       "entry": null,
       "price_marks": null,
       "previous_trade": null,
